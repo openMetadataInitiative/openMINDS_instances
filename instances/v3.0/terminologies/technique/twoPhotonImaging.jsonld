@@ -1,0 +1,14 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.ebrains.eu/vocab/"
+  },
+  "@id": "https://openminds.ebrains.eu/instances/technique/twoPhotonImaging",
+  "@type": "https://openminds.ebrains.eu/controlledTerms/Technique",
+  "definition": "An optical imaging technique that involves two-photon microscopy and subsequent processing to produce images.",
+  "description": null,
+  "name": "two-photon imaging",
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "2-photon imaging"
+  ]
+}
