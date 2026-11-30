@@ -5,7 +5,7 @@
   "@id": "https://openminds.om-i.org/instances/molecularEntity/monocrystallineIronOxideNanoparticle",
   "@type": "https://openminds.om-i.org/types/MolecularEntity",
   "definition": "A discrete, nanometer-scale crystal of magnetite or maghemite characterized by a continuous, defect-free atomic lattice that exhibits superparamagnetic behavior.",
-  "description": "Due to their magnetic properties, monocrystalline iron oxide nanoparticles (MIONs) are often used in molecular imaging and MRI.",
+  "description": null,
   "name": "monocrystalline iron oxide nanoparticle",
   "otherCrossReference": null,
   "otherOntologyIdentifier": [
