@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/molecularEntity/Mapk8ip2Gene",
+  "@type": "https://openminds.om-i.org/types/MolecularEntity",
+  "definition": "A gene that encodes a scaffold protein thought to regulate the c-Jun amino-terminal kinase signaling pathway. [adapted from [NCBI gene](https://www.ncbi.nlm.nih.gov/gene/23542)]",
+  "description": null,
+  "name": "Mapk8ip2 gene",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "https://www.ncbi.nlm.nih.gov/gene/23542",
+    "https://www.ncbi.nlm.nih.gov/gene/60597"
+  ],
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "MAPK8IP2",
+    "PRKM8IPL"
+  ]
+}

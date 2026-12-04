@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/molecularEntity/calciumCalmodulinProteinKinaseIIPromoter",
+  "@type": "https://openminds.om-i.org/types/MolecularEntity",
+  "definition": "A promoter of the Camk2a gene, which encodes the calcium calmodulin protein kinase II alpha chain.",
+  "description": null,
+  "name": "calcium calmodulin protein kinase II promoter",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": null,
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "CaMKIIa promoter",
+    "Camk2a promoter"
+  ]
+}
