@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/molecularEntity/AP5",
+  "@type": "https://openminds.om-i.org/types/MolecularEntity",
+  "definition": "A chemical compound that is a selective NMDA receptor antagonist, competitively inhibiting the glutamate binding site, primarily through its D-isomer. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/AP5)]",
+  "description": "AP5 exists as D- and L-isomers, as well as a racemic mixture of both. It is generally very fast-acting in vitro and blocks NMDA receptors at micromolar concentrations. It is useful to isolate the action of other glutamate receptors in the brain, namely AMPA and kainate receptors, and it is sometimes used in conjunction with the calcium chelator BAPTA to determine whether NMDA receptors are required for a particular cellular process. AP5 has been used to study NMDA receptor-dependent long-term potentiation (LTP) in the mammalian hippocampus. It also blocks the cellular analog of classical conditioning in the sea slug Aplysia californica, and has similar effects on Aplysia LTP, since NMDA receptors are required for both. Finally, it can block the conversion of a silent synapse to an active one, since this conversion is NMDA receptor-dependent. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/AP5)]",
+  "name": "AP5",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "http://id.nlm.nih.gov/mesh/2018/M0024150",
+    "http://uri.interlex.org/base/ilx_0100867"
+  ],
+  "preferredCrossReference": "https://pubchem.ncbi.nlm.nih.gov/compound/1216",
+  "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/CHEBI_138644",
+  "synonym": [
+    "APV",
+    "2-amino-5-phosphonopentanoic acid"
+  ]
+}
