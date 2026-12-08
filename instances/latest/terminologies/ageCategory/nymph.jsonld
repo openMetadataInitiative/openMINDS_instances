@@ -4,7 +4,7 @@
   },
   "@id": "https://openminds.om-i.org/instances/ageCategory/nymph",
   "@type": "https://openminds.om-i.org/types/AgeCategory",
-  "definition": "Immature life cycle stage of a hemimetabolous invertebrate (e.g. crickets, locusts, cockroaches), which develops gradually into the adult without a pupa stage.",
+  "definition": "Life cycle stage of hemimetabolous insects that follows the embryo stage and precedes the adult stage with gradual development and no metamorphosis.",
   "description": null,
   "name": "nymph",
   "otherCrossReference": null,
@@ -12,6 +12,8 @@
   "preferredCrossReference": null,
   "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0014405",
   "synonym": [
-    "nymph stage"
+    "nymph stage",
+    "nymphal stage",
+    "naiad"
   ]
 }

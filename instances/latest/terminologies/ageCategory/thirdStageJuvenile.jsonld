@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/ageCategory/thirdStageJuvenile",
+  "@type": "https://openminds.om-i.org/types/AgeCategory",
+  "definition": "Third juvenile life cycle substage of nematodes that starts after the second molt and ends with the third molt.",
+  "description": null,
+  "name": "third-stage juvenile",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": null,
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/WBls_0000108",
+  "synonym": [
+    "J3",
+    "J3 stage",
+    "third juvenile stage",
+    "L3",
+    "third-stage larva"
+  ]
+}

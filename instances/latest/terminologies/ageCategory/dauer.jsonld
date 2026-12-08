@@ -4,7 +4,7 @@
   },
   "@id": "https://openminds.om-i.org/instances/ageCategory/dauer",
   "@type": "https://openminds.om-i.org/types/AgeCategory",
-  "definition": "Developmentally arrested, stress-resistant alternative larval stage of some nematodes (e.g. *Caenorhabditis elegans*), entered instead of the third larval stage under unfavourable conditions.",
+  "definition": "Life cycle stage of some nematodes that occurs during the juvenile stage between the second and third molts (as an alternative third-stage juvenile), where development pauses in a stress-resistant state under unfavorable conditions.",
   "description": null,
   "name": "dauer",
   "otherCrossReference": null,
@@ -12,7 +12,10 @@
   "preferredCrossReference": null,
   "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/WBls_0000032",
   "synonym": [
+    "dauer stage",
+    "dauer juvenile",
     "dauer larva",
-    "dauer stage"
+    "infective juvenile",
+    "infective third-stage juvenile"
   ]
 }

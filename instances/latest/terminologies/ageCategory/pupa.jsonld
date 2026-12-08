@@ -4,7 +4,7 @@
   },
   "@id": "https://openminds.om-i.org/instances/ageCategory/pupa",
   "@type": "https://openminds.om-i.org/types/AgeCategory",
-  "definition": "Life cycle stage of a holometabolous insect that follows the larva stage and precedes the adult stage, during which metamorphosis takes place.",
+  "definition": "Life cycle stage of holometabolous insects that follows the larva stage and precedes the adult stage, during which metamorphosis takes place.",
   "description": null,
   "name": "pupa",
   "otherCrossReference": null,
@@ -12,8 +12,9 @@
   "preferredCrossReference": null,
   "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0000070",
   "synonym": [
-    "pupal stage",
     "pupa stage",
-    "chrysalis stage"
+    "pupal stage",
+    "chrysalis",
+    "tumbler"
   ]
 }
