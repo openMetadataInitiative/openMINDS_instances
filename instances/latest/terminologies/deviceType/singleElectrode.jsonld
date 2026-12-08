@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/deviceType/singleElectrode",
+  "@type": "https://openminds.om-i.org/types/DeviceType",
+  "definition": "An electrical conductor, not part of an array, with a macroscale contact for recording from or stimulating tissue.",
+  "description": "A single electrode has a contact that is typically about 100 micrometers across or larger, so it records the summed activity of many cells rather than single units. Besides recording field potentials or muscle activity and delivering stimulation, it often serves as a reference or ground electrode. Examples include chlorided silver reference wires, electromyography wire electrodes, electroencephalography cup electrodes and concentric bipolar stimulating electrodes.",
+  "name": "single electrode",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "http://uri.interlex.org/base/ilx_0103703"
+  ],
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "macro-electrode",
+    "macroelectrode",
+    "single macro-electrode",
+    "single macroelectrode"
+  ]
+}

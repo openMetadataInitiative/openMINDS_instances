@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/deviceType/pipette",
+  "@type": "https://openminds.om-i.org/types/DeviceType",
+  "definition": "A glass or plastic instrument, typically with a graduated scale, used to measure, collect and transfer precise volumes of liquids.",
+  "description": "Most pipettes work by creating a partial vacuum above the liquid-holding chamber and selectively releasing it to draw up and dispense liquid. Designs range from simple volumetric, graduated, Pasteur and transfer pipettes to adjustable air-displacement, positive-displacement and electronic pipettes, with differing levels of accuracy and precision. Pipettes dispensing less than 1000 microliters are sometimes called micropipettes. They should not be confused with the glass micropipettes pulled to a fine tip for patch clamp, intracellular recording or microinjection. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Pipette)]",
+  "name": "pipette",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "http://purl.obolibrary.org/obo/OBI_0002488"
+  ],
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0108906",
+  "synonym": [
+    "laboratory pipette",
+    "pipet",
+    "pipettor"
+  ]
+}

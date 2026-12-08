@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/deviceType/singleMicroelectrode",
+  "@type": "https://openminds.om-i.org/types/DeviceType",
+  "definition": "A solid electrical conductor, not part of an array, insulated except at a micrometer-scale tip, used to record from or stimulate cells or tissue.",
+  "description": "A single microelectrode has a tip that is typically tens of micrometers wide or less, small enough to record from one or a few nearby neurons or to stimulate a small volume of tissue. It is usually made from a thin wire of tungsten, platinum-iridium or carbon fiber, coated with glass or a polymer. Examples include tungsten microelectrodes for extracellular recording, platinum-iridium or iridium oxide microelectrodes for intracortical microstimulation, and carbon-fiber microelectrodes for fast-scan cyclic voltammetry and constant-potential amperometry of neurotransmitters such as dopamine.",
+  "name": "single microelectrode",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "http://id.nlm.nih.gov/mesh/2018/M0013779"
+  ],
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "micro-electrode",
+    "microelectrode",
+    "single micro-electrode"
+  ]
+}
