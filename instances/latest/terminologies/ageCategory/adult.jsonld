@@ -4,7 +4,7 @@
   },
   "@id": "https://openminds.om-i.org/instances/ageCategory/adult",
   "@type": "https://openminds.om-i.org/types/AgeCategory",
-  "definition": "Life cycle stage of a subject that starts with sexual maturity and ends with death.",
+  "definition": "Life cycle stage of an animal that starts with sexual maturity and ends with death.",
   "description": null,
   "name": "adult",
   "otherCrossReference": null,
@@ -16,6 +16,8 @@
   "synonym": [
     "adult stage",
     "post-juvenile adult",
-    "post-juvenile adult stage"
+    "post-juvenile adult stage",
+    "imago",
+    "imaginal stage"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/ageCategory/larva",
+  "@type": "https://openminds.om-i.org/types/AgeCategory",
+  "definition": "Life cycle stage of animals with indirect development that follows the embryo stage and precedes metamorphosis.",
+  "description": null,
+  "name": "larva",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": null,
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": "http://purl.obolibrary.org/obo/UBERON_0000069",
+  "synonym": [
+    "larva stage",
+    "larval stage",
+    "tadpole"
+  ]
+}

@@ -4,7 +4,7 @@
   },
   "@id": "https://openminds.om-i.org/instances/ageCategory/juvenile",
   "@type": "https://openminds.om-i.org/types/AgeCategory",
-  "definition": "Life cycle stage of a subject that starts with the independence of the nest and/or caregiver and ends with sexual maturity.",
+  "definition": "Life cycle stage of an animal with an immature adult body plan that starts at independence from the nest or caregiver in species with direct development, or metamorphosis in species with indirect development and ends at sexual maturity.",
   "description": null,
   "name": "juvenile",
   "otherCrossReference": null,
