@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/deviceType/electrodeArray",
+  "@type": "https://openminds.om-i.org/types/DeviceType",
+  "definition": "A device carrying several macroscale conductive contact points, enabling recording from or stimulation of tissue in separate channels.",
+  "description": "An electrode array has contacts that are typically 100 micrometers to several millimeters across, on one carrier such as a flexible sheet, a lead or a cap. It records field potentials or stimulates at several sites at once, rather than recording single units. Examples include electrocorticography grids, multi-contact stereo-electroencephalography depth electrodes, scalp electroencephalography caps and electromyography arrays.",
+  "name": "electrode array",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": null,
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": null,
+  "synonym": [
+    "macro-electrode array",
+    "macroelectrode array"
+  ]
+}

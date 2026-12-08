@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/deviceType/microelectrodeArray",
+  "@type": "https://openminds.om-i.org/types/DeviceType",
+  "definition": "A device carrying several micrometer-scale conductive contact points, enabling neural signals to be obtained or delivered in separate channels.",
+  "description": "A microelectrode array has from a few to thousands of contacts, so spikes and local field potentials can be recorded, or stimulation delivered, at many sites at once. It can penetrate tissue or be planar, for in vitro slices, cultures or retina. Examples include silicon probes (such as Michigan and Neuropixels probes), Utah arrays, flexible polymer probes, microwire arrays (such as tetrodes) and high-density CMOS-based arrays. [adapted from [Wikipedia](https://en.wikipedia.org/wiki/Microelectrode_array)]",
+  "name": "microelectrode array",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": null,
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0106913",
+  "synonym": [
+    "MEA",
+    "micro-electrode array",
+    "multi-electrode array",
+    "multielectrode array"
+  ]
+}
