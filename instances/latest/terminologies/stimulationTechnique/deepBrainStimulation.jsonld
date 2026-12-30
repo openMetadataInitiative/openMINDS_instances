@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://openminds.om-i.org/props/"
+  },
+  "@id": "https://openminds.om-i.org/instances/stimulationTechnique/deepBrainStimulation",
+  "@type": "https://openminds.om-i.org/types/StimulationTechnique",
+  "definition": "An electrical stimulation technique that delivers pulses to targeted deep brain structures through implanted electrodes.",
+  "description": null,
+  "name": "deep brain stimulation",
+  "otherCrossReference": null,
+  "otherOntologyIdentifier": [
+    "https://w3id.org/sstim/vocab#techDBS"
+  ],
+  "preferredCrossReference": null,
+  "preferredOntologyIdentifier": "http://uri.interlex.org/base/ilx_0102970",
+  "synonym": [
+    "DBS"
+  ]
+}
